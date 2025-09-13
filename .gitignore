@@ -1,0 +1,21 @@
+# Ignore Visual Studio build files
+*.obj
+*.exe
+*.ilk
+*.log
+*.pdb
+*.idb
+*.tlog
+*.lastbuildstate
+*.user
+*.filters
+*.vcxproj.*
+
+# Ignore build output directories
+x64/
+Debug/
+Release/
+
+# Ignore other system files
+*.DS_Store
+Thumbs.db
